@@ -1,0 +1,517 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #04131c;
+  overflow: hidden;
+}
+
+/* Header Navigation */
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 65px;
+  z-index: 20;
+}
+
+.logo {
+  font-size: 34px;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+}
+
+.nav li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+.nav li a:hover {
+  color: #ff3700;
+}
+
+/* Underline Search Bar */
+.search {
+  position: relative;
+  width: 240px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.search .fa-search {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  padding-right: 10px;
+  margin-right: 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.search input {
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.search input::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Fullscreen Hero Banner */
+.banner {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  padding: 0 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: radial-gradient(circle at 72% 42%, #2c8293 0%, #12394b 48%, #06121a 100%) no-repeat;
+  background-size: cover;
+  background-position: center top;
+  overflow: hidden;
+  transition: background-image 0.6s ease-in-out;
+}
+
+/* Subtle left & bottom vignette for text legibility */
+.banner::before {
+  position: absolute;
+  content: '';
+  inset: 0;
+  background: radial-gradient(circle at 65% 40%, rgba(0, 0, 0, 0.05) 0%, rgba(0, 12, 20, 0.72) 85%),
+              linear-gradient(90deg, rgba(0, 10, 18, 0.78) 0%, rgba(0, 10, 18, 0.2) 50%, rgba(0, 10, 18, 0.45) 100%);
+  pointer-events: none;
+}
+
+/* Left Content Area */
+.content {
+  position: relative;
+  max-width: 470px;
+  display: none;
+  z-index: 10;
+  margin-top: 30px;
+}
+
+.content.active {
+  display: block;
+  animation: fadeSlide 0.45s ease-out;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stylized Movie Titles */
+.movie-title {
+  max-width: 280px;
+  margin-bottom: 14px;
+}
+
+.mermaid-brand {
+  text-align: center;
+  width: fit-content;
+  margin-bottom: 14px;
+}
+
+.disney-script {
+  display: block;
+  font-family: 'Great Vibes', cursive;
+  font-size: 26px;
+  color: #e6d5b8;
+  letter-spacing: 1px;
+  margin-bottom: -8px;
+}
+
+.serif-title {
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f3e5c8;
+  line-height: 1.05;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.8);
+}
+
+.serif-title small {
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  vertical-align: middle;
+}
+
+.serif-title span {
+  font-family: 'Cinzel', serif;
+  font-size: 44px;
+  font-weight: 800;
+  display: block;
+  background: linear-gradient(180deg, #fff5d6 0%, #c8a256 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sub-brand {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: rgba(255, 255, 255, 0.7);
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* Metadata Row: 2023 | 12+ | 2h 14min | Romance */
+.banner .content h4 {
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 400;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.banner .content h4 span {
+  padding: 0 12px;
+  border-right: 1px solid rgba(255, 255, 255, 0.35);
+  line-height: 1.1;
+}
+
+.banner .content h4 span:first-child {
+  padding-left: 0;
+}
+
+.banner .content h4 span:last-child {
+  border-right: none;
+}
+
+.banner .content h4 span i {
+  background: #ff3700;
+  color: #ffffff;
+  padding: 2px 8px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 3px;
+  font-style: normal;
+}
+
+.banner .content p {
+  font-size: 12.5px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 24px;
+}
+
+/* Action Buttons */
+.banner .content .button {
+  display: flex;
+  gap: 14px;
+}
+
+.banner .content .button a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ff3700;
+  color: #ffffff;
+  padding: 9px 22px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.banner .content .button a:nth-child(2) {
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.banner .content .button a:hover {
+  background: #e03000;
+  transform: translateY(-1px);
+}
+
+.banner .content .button a:nth-child(2):hover {
+  background: #ff3700;
+  border-color: #ff3700;
+}
+
+/* Right Glassmorphic 3D Coverflow Container */
+.banner .carousel-box {
+  position: relative;
+  width: 680px;
+  height: 410px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(12, 26, 36, 0.28);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 10px;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1200px;
+}
+
+.list-empty {
+  position: absolute;
+  z-index: 11;
+  max-width: 290px;
+  padding: 18px;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.carousel-item {
+  position: absolute;
+  width: 175px;
+  height: 265px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.75);
+  transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1),
+              opacity 0.5s ease,
+              filter 0.5s ease;
+  user-select: none;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-item.poster-placeholder {
+  background: linear-gradient(145deg, #ff3700, #12384a 65%, #06131c);
+}
+
+.carousel-item.poster-placeholder::after {
+  content: attr(data-trailer);
+  position: absolute;
+  inset: auto 12px 18px;
+  color: #fff;
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 10px #000;
+}
+
+.banner .content .button a.selected {
+  background: #18864b;
+  border-color: #18864b;
+}
+
+/* Bottom Watch Trailer & Social Links */
+.play {
+  position: absolute;
+  bottom: 28px;
+  left: 65px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  z-index: 15;
+  transition: 0.3s;
+}
+
+.play i {
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.play:hover {
+  color: #ff3700;
+}
+
+.play:hover i {
+  color: #ff3700;
+}
+
+.play[aria-disabled="true"] {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.sci {
+  position: absolute;
+  bottom: 28px;
+  right: 65px;
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  z-index: 15;
+}
+
+.sci li a {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.sci li a:hover {
+  color: #ff3700;
+}
+
+/* Trailer Video Modal */
+.trailer {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(20px);
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+body.trailer-open {
+  overflow: hidden;
+}
+
+.trailer h2 {
+  position: absolute;
+  top: 28px;
+  left: 40px;
+  color: #fff;
+  font-size: 18px;
+  z-index: 2;
+}
+
+.trailer iframe {
+  max-width: 850px;
+  width: 90%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  background: #000;
+}
+
+#trailer-external {
+  position: absolute;
+  bottom: 24px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+}
+
+#trailer-external:hover {
+  color: #ff3700;
+}
+
+.trailer-close {
+  position: absolute;
+  top: 24px;
+  right: 40px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  cursor: pointer;
+  z-index: 3;
+  font-size: 18px;
+}
+
+.trailer-close:hover,
+.trailer-close:focus-visible {
+  background: #ff3700;
+  outline: none;
+}
+
+.carousel-item[hidden] {
+  display: none;
+}
+
+.trailer.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+.trailer video {
+  max-width: 850px;
+  width: 90%;
+  border-radius: 8px;
+  outline: none;
+}
+
+.close {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  cursor: pointer;
+  filter: invert(1);
+  max-width: 28px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+  body {
+    overflow-y: auto;
+  }
+  .banner {
+    height: auto;
+    min-height: 100vh;
+    flex-direction: column;
+    padding: 120px 30px 90px;
+    gap: 40px;
+  }
+  .banner .carousel-box {
+    width: 100%;
+    max-width: 680px;
+  }
+}

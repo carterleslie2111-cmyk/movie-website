@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iMovies</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <a href="#" class="logo" data-view="all">iMovies</a>
+    <ul class="nav">
+      <li><a href="#" data-view="all" aria-label="Home"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+      <li><a href="#">Adults</a></li>
+      <li><a href="#">Kids</a></li>
+      <li><a href="#">Trend</a></li>
+      <li><a href="#" data-view="my-list">My List</a></li>
+    </ul>
+    <div class="search">
+      <i class="fa fa-search" aria-hidden="true"></i>
+      <input type="text" placeholder="Search" />
+    </div>
+  </header>
+
+  <div class="banner">
+    <!-- Movie 0: The Black Demon -->
+    <div class="content the-black-demon">
+      <div class="title-wrapper">
+        <span class="sub-brand">THRILLER</span>
+        <h2 class="serif-title">THE BLACK<br><span>DEMON</span></h2>
+      </div>
+      <h4>
+        <span>2023</span>
+        <span><i>15+</i></span>
+        <span>1h 40min</span>
+        <span>Horror</span>
+      </h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor augue tristique, eget dignissim ornare. Nullam vel hendrerit metus, a interdum risus.
+      </p>
+      <div class="button">
+        <a href="#"><i class="fa fa-play" aria-hidden="true"></i> WATCH</a>
+        <a href="#"><i class="fa fa-plus" aria-hidden="true"></i> MY LIST</a>
+      </div>
+    </div>
+
+    <!-- Movie 1: The Tank -->
+    <div class="content the-tank">
+      <div class="title-wrapper">
+        <span class="sub-brand">HORROR</span>
+        <h2 class="serif-title">THE<br><span>TANK</span></h2>
+      </div>
+      <h4>
+        <span>2023</span>
+        <span><i>15+</i></span>
+        <span>1h 40min</span>
+        <span>Mystery</span>
+      </h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor augue tristique, eget dignissim ornare. Nullam vel hendrerit metus, a interdum risus.
+      </p>
+      <div class="button">
+        <a href="#"><i class="fa fa-play" aria-hidden="true"></i> WATCH</a>
+        <a href="#"><i class="fa fa-plus" aria-hidden="true"></i> MY LIST</a>
+      </div>
+    </div>
+
+    <!-- Movie 2: The Little Mermaid (Default Active Center) -->
+    <div class="content the-little-mermaid active">
+      <div class="title-wrapper mermaid-brand">
+        <span class="disney-script">Disney</span>
+        <h2 class="serif-title gold-text">
+          <small>THE</small> LITTLE<br><span>MERMAID</span>
+        </h2>
+      </div>
+      <h4>
+        <span>2023</span>
+        <span><i>12+</i></span>
+        <span>2h 14min</span>
+        <span>Romance</span>
+      </h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor augue tristique, eget dignissim ornare. Nullam vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a tempus risus tempus sed. Proin ornare massa eget rhoncus. In rutrum aliquet dui, et placerat est molestie id.
+      </p>
+      <div class="button">
+        <a href="#"><i class="fa fa-play" aria-hidden="true"></i> WATCH</a>
+        <a href="#"><i class="fa fa-plus" aria-hidden="true"></i> MY LIST</a>
+      </div>
+    </div>
+
+    <!-- Movie 3: 65 -->
+    <div class="content sixty-five">
+      <div class="title-wrapper">
+        <span class="sub-brand">ADAM DRIVER</span>
+        <h2 class="serif-title"><span>65</span></h2>
+      </div>
+      <h4>
+        <span>2023</span>
+        <span><i>13+</i></span>
+        <span>1h 33min</span>
+        <span>Sci-Fi</span>
+      </h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor augue tristique, eget dignissim ornare. Nullam vel hendrerit metus, a interdum risus.
+      </p>
+      <div class="button">
+        <a href="#"><i class="fa fa-play" aria-hidden="true"></i> WATCH</a>
+        <a href="#"><i class="fa fa-plus" aria-hidden="true"></i> MY LIST</a>
+      </div>
+    </div>
+
+    <!-- Movie 4: The Covenant -->
+    <div class="content the-covenant">
+      <img src="the-covenant.jpg" alt="The Covenant" class="movie-title" />
+      <h4>
+        <span>2023</span>
+        <span><i>15+</i></span>
+        <span>2h 03min</span>
+        <span>Action</span>
+      </h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor augue tristique, eget dignissim ornare. Nullam vel hendrerit metus, a interdum risus.
+      </p>
+      <div class="button">
+        <a href="#"><i class="fa fa-play" aria-hidden="true"></i> WATCH</a>
+        <a href="#"><i class="fa fa-plus" aria-hidden="true"></i> MY LIST</a>
+      </div>
+    </div>
+
+    <!-- 3D Glassmorphic Coverflow Carousel -->
+    <div class="carousel-box">
+      <p class="list-empty" id="list-empty" aria-live="polite" hidden>No movies in your list yet. Add one with the MY LIST button.</p>
+      <div class="carousel" id="coverflow">
+        <div class="carousel-item" data-index="0" data-bg="the-black-demon.jpg" data-target="the-black-demon" data-trailer="1FRtbDz6U1Y" data-full-movie="https://www.youtube.com/results?search_query=The%20Black%20Demon%202023%20full%20movie%20official%20YouTube">
+          <img src="the-black-demon.jpg" alt="The Black Demon" />
+        </div>
+        <div class="carousel-item" data-index="1" data-bg="the-tank.jpg" data-target="the-tank" data-trailer="ugp6mE_0Rf4" data-full-movie="https://www.youtube.com/results?search_query=The%20Tank%202023%20full%20movie%20official%20YouTube">
+          <img src="the-tank.jpg" alt="The Tank" />
+        </div>
+        <div class="carousel-item active" data-index="2" data-bg="the-little-mermaid.jpg" data-target="the-little-mermaid" data-trailer="kpGo2_d3oYE" data-full-movie="https://www.youtube.com/results?search_query=The%20Little%20Mermaid%202023%20full%20movie%20official%20YouTube">
+          <img src="the-little-mermaid.jpg" alt="The Little Mermaid" />
+        </div>
+        <div class="carousel-item" data-index="3" data-bg="65.jpg" data-target="sixty-five" data-trailer="bHXejJq5vr0" data-full-movie="https://www.youtube.com/results?search_query=65%202023%20full%20movie%20official%20YouTube">
+          <img src="65.jpg" alt="65" />
+        </div>
+        <div class="carousel-item" data-index="4" data-bg="the-covenant.jpg" data-target="the-covenant" data-trailer="02PPMPArNEQ" data-full-movie="https://www.youtube.com/results?search_query=Guy%20Ritchie%27s%20The%20Covenant%202023%20full%20movie%20official%20YouTube">
+          <img src="the-covenant.jpg" alt="The Covenant" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Footer Bar -->
+    <a href="#" class="play">
+      <i class="far fa-play-circle" aria-hidden="true"></i> WATCH TRAILER
+    </a>
+
+    <ul class="sci">
+      <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+      <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+      <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+    </ul>
+  </div>
+
+  <!-- Trailer Modal -->
+  <div class="trailer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Movie trailer">
+    <button type="button" class="trailer-close" aria-label="Close trailer">
+      <i class="fa fa-xmark" aria-hidden="true"></i>
+    </button>
+    <h2 id="trailer-title">Movie trailer</h2>
+    <iframe id="trailer-frame" title="Movie trailer" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    <a id="trailer-external" href="#" target="_blank" rel="noopener noreferrer">Open trailer on YouTube</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
